@@ -1,0 +1,15 @@
+{
+  "writePaths": {
+    "backend": [
+      "runtime/**"
+    ],
+    "frontend": [
+      "runtime/client/**"
+    ],
+    "architect": [
+      "docs/**",
+      "README.md",
+      "CHANGELOG.md"
+    ]
+  }
+}

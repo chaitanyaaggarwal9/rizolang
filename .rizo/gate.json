@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "name": "Types",
+      "command": "npm run typecheck",
+      "timeoutSeconds": 300
+    },
+    {
+      "name": "Tests",
+      "command": "npm test",
+      "timeoutSeconds": 600
+    }
+  ]
+}

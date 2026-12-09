@@ -458,7 +458,7 @@ Rizo Lang is designed to be written by AI models as well as people:
 - Error messages include a `fix:` line that a model can apply directly, and `rizolang build app.rz --json` returns them as JSON. `rizolang check app.rz --json` does the same without writing any files.
 - `rizolang audit app.rz` reviews a file for risky choices that are allowed but often a mistake (public writes, personal data that isn't `private`, loose rate limits…), each with its location and a fix. It exits with 1 on warnings, so it can run in CI.
 - Every generated app describes its API in `openapi.json` (also served at `/_rizo/openapi.json`), and AI agents call it with API tokens limited to the endpoints you choose.
-- The Rizo VS Code extension ([rizobot.com](https://rizobot.com)) will detect `.rz` files and load the spec automatically.
+- The [Rizo VS Code extension](https://rizobot.com/rizobot) detects `.rz` files and loads the spec automatically, highlights the syntax, and shows the compiler's errors and audit warnings in the editor with a **Fix with Rizo** quick fix (since Rizo 0.7.0). In Team mode (coming in Rizo 0.8.0), [`.rizo/team.json`](.rizo/team.json) tells its agents where they may write in this repository, and [`.rizo/gate.json`](.rizo/gate.json) lists the checks its release gate runs.
 
 ---
 
@@ -478,7 +478,7 @@ Rizo Lang is in **early development**, so expect the language to change before 1
 - [x] **Milestone 9** ([v0.6.0](https://github.com/chaitanyaaggarwal9/rizolang/releases/tag/v0.6.0)): profile, email and password changes on the account page, search and richer list filters, `rizolang dev`, a health check, graceful shutdown and a generated `Dockerfile`
 - [x] Publish the compiler to npm ([`rizolang`](https://www.npmjs.com/package/rizolang))
 - [x] **Milestone 10** ([v0.7.0](https://github.com/chaitanyaaggarwal9/rizolang/releases/tag/v0.7.0)): linked records (`with`), site branding, built-in admin pages and file uploads
-- [ ] A VS Code extension with syntax highlighting
+- [x] Editor support: highlighting, the spec as a built-in skill and compiler checks in the [Rizo VS Code extension](https://rizobot.com/rizobot) 0.7.0
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
 
